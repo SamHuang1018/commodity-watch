@@ -76,11 +76,20 @@
     },
     {
       "platform": "momo",
+      "pid": "14773132",
+      "name": "【Apple】AirPods Pro 3",
+      "price": 6811,
+      "buyable": true,
+      "status": "庫存1",
+      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14773132"
+    },
+    {
+      "platform": "momo",
       "pid": "14620292",
       "name": "保護套組【Apple】AirPods Pro 3",
       "price": 6911,
       "buyable": true,
-      "status": "庫存412",
+      "status": "庫存404",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14620292"
     },
     {
@@ -89,7 +98,7 @@
       "name": "六合一快充線組【Apple】AirPods Pro 3",
       "price": 6911,
       "buyable": true,
-      "status": "庫存412",
+      "status": "庫存404",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14621201"
     },
     {
@@ -116,7 +125,7 @@
       "name": "保護套組【Apple】AirPods Pro 3",
       "price": 6911,
       "buyable": true,
-      "status": "庫存819",
+      "status": "庫存806",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15328987"
     },
     {
@@ -136,6 +145,15 @@
       "buyable": true,
       "status": "庫存20",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=TP00108380000039"
+    },
+    {
+      "platform": "momo",
+      "pid": "14770100",
+      "name": "【Apple】AirPods Pro 3 主動式降噪 藍牙耳機搭配MagSafe充電盒(MFHP4TA/A)",
+      "price": 6811,
+      "buyable": false,
+      "status": "售完",
+      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14770100"
     }
   ]
 }
