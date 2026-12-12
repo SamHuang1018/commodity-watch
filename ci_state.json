@@ -80,17 +80,8 @@
       "name": "保護套組【Apple】AirPods Pro 3",
       "price": 6911,
       "buyable": true,
-      "status": "庫存284",
+      "status": "庫存275",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14620292"
-    },
-    {
-      "platform": "momo",
-      "pid": "15328987",
-      "name": "保護套組【Apple】AirPods Pro 3",
-      "price": 6911,
-      "buyable": true,
-      "status": "庫存515",
-      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15328987"
     },
     {
       "platform": "momo",
@@ -98,8 +89,17 @@
       "name": "保護套組【Apple】AirPods Pro 3",
       "price": 6911,
       "buyable": true,
-      "status": "庫存46",
+      "status": "庫存38",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14740370"
+    },
+    {
+      "platform": "momo",
+      "pid": "15328987",
+      "name": "保護套組【Apple】AirPods Pro 3",
+      "price": 6911,
+      "buyable": true,
+      "status": "庫存499",
+      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15328987"
     },
     {
       "platform": "momo",
@@ -107,7 +107,7 @@
       "name": "犀牛盾保護套組【Apple】AirPods Pro 3",
       "price": 7411,
       "buyable": true,
-      "status": "庫存33",
+      "status": "庫存30",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15383247"
     },
     {
@@ -116,7 +116,7 @@
       "name": "六合一快充線組【Apple】AirPods Pro 3",
       "price": 8090,
       "buyable": true,
-      "status": "庫存284",
+      "status": "庫存275",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14621201"
     },
     {
@@ -134,7 +134,7 @@
       "name": "六合一清潔組【Apple】AirPods Pro 3",
       "price": 7011,
       "buyable": true,
-      "status": "庫存284",
+      "status": "庫存275",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14636804"
     },
     {
@@ -143,7 +143,7 @@
       "name": "【Apple】AirPods Pro 3",
       "price": 6811,
       "buyable": true,
-      "status": "庫存46",
+      "status": "庫存38",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14717284"
     },
     {
