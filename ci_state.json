@@ -31,24 +31,6 @@
     },
     {
       "platform": "PChome",
-      "pid": "DYAJCH-1900JGS4C",
-      "name": "Apple 蘋果 AirPods Pro 3",
-      "price": 7151,
-      "buyable": true,
-      "status": "ForSale",
-      "url": "https://24h.pchome.com.tw/prod/DYAJCH-1900JGS4C"
-    },
-    {
-      "platform": "PChome",
-      "pid": "DYAJCH-A900J8LJC",
-      "name": "Apple 蘋果 AirPods Pro 3",
-      "price": 6974,
-      "buyable": true,
-      "status": "ForSale",
-      "url": "https://24h.pchome.com.tw/prod/DYAJCH-A900J8LJC"
-    },
-    {
-      "platform": "PChome",
       "pid": "DYAJCH-1900JGS74",
       "name": "Apple 蘋果 AirPods Pro 3",
       "price": 7430,
@@ -67,6 +49,24 @@
     },
     {
       "platform": "PChome",
+      "pid": "DYAJCH-1900JGS4C",
+      "name": "Apple 蘋果 AirPods Pro 3",
+      "price": 7151,
+      "buyable": true,
+      "status": "ForSale",
+      "url": "https://24h.pchome.com.tw/prod/DYAJCH-1900JGS4C"
+    },
+    {
+      "platform": "PChome",
+      "pid": "DYAJCH-A900J8LJC",
+      "name": "Apple 蘋果 AirPods Pro 3",
+      "price": 6974,
+      "buyable": true,
+      "status": "ForSale",
+      "url": "https://24h.pchome.com.tw/prod/DYAJCH-A900J8LJC"
+    },
+    {
+      "platform": "PChome",
       "pid": "DYAJCH-1900JGS34",
       "name": "Apple 蘋果 AirPods Pro 3",
       "price": 7058,
@@ -80,17 +80,8 @@
       "name": "保護套組【Apple】AirPods Pro 3",
       "price": 6911,
       "buyable": true,
-      "status": "庫存248",
+      "status": "庫存236",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14620292"
-    },
-    {
-      "platform": "momo",
-      "pid": "14740370",
-      "name": "保護套組【Apple】AirPods Pro 3",
-      "price": 6911,
-      "buyable": true,
-      "status": "庫存10",
-      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14740370"
     },
     {
       "platform": "momo",
@@ -98,7 +89,7 @@
       "name": "保護套組【Apple】AirPods Pro 3",
       "price": 6911,
       "buyable": true,
-      "status": "庫存468",
+      "status": "庫存436",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15328987"
     },
     {
@@ -107,7 +98,7 @@
       "name": "犀牛盾保護套組【Apple】AirPods Pro 3",
       "price": 7411,
       "buyable": true,
-      "status": "庫存53",
+      "status": "庫存51",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15383247"
     },
     {
@@ -116,7 +107,7 @@
       "name": "六合一快充線組【Apple】AirPods Pro 3",
       "price": 8090,
       "buyable": true,
-      "status": "庫存248",
+      "status": "庫存236",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14621201"
     },
     {
@@ -134,17 +125,8 @@
       "name": "六合一清潔組【Apple】AirPods Pro 3",
       "price": 7011,
       "buyable": true,
-      "status": "庫存248",
+      "status": "庫存236",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14636804"
-    },
-    {
-      "platform": "momo",
-      "pid": "14717284",
-      "name": "【Apple】AirPods Pro 3",
-      "price": 6811,
-      "buyable": true,
-      "status": "庫存10",
-      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14717284"
     },
     {
       "platform": "momo",
@@ -154,6 +136,15 @@
       "buyable": true,
       "status": "庫存9",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=TP00108380000039"
+    },
+    {
+      "platform": "momo",
+      "pid": "14717284",
+      "name": "【Apple】AirPods Pro 3",
+      "price": 6811,
+      "buyable": false,
+      "status": "售完",
+      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14717284"
     }
   ]
 }
