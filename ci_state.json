@@ -13,87 +13,6 @@
   "latest": [
     {
       "platform": "PChome",
-      "pid": "DGAV0M-A900KU63H",
-      "name": "AirPods Pro 3",
-      "price": 5609,
-      "buyable": true,
-      "status": "ForSale",
-      "url": "https://24h.pchome.com.tw/prod/DGAV0M-A900KU63H"
-    },
-    {
-      "platform": "PChome",
-      "pid": "DGAV0M-A900KU666",
-      "name": "AirPods Pro 3",
-      "price": 5609,
-      "buyable": true,
-      "status": "ForSale",
-      "url": "https://24h.pchome.com.tw/prod/DGAV0M-A900KU666"
-    },
-    {
-      "platform": "PChome",
-      "pid": "DYAJCH-1900JGS6A",
-      "name": "Apple 蘋果 AirPods Pro 3",
-      "price": 7430,
-      "buyable": true,
-      "status": "ForSale",
-      "url": "https://24h.pchome.com.tw/prod/DYAJCH-1900JGS6A"
-    },
-    {
-      "platform": "PChome",
-      "pid": "DYAJCH-1900JLHPE",
-      "name": "Apple 蘋果 AirPods Pro 3",
-      "price": 6599,
-      "buyable": true,
-      "status": "ForSale",
-      "url": "https://24h.pchome.com.tw/prod/DYAJCH-1900JLHPE"
-    },
-    {
-      "platform": "PChome",
-      "pid": "DYAJCH-1900JGS74",
-      "name": "Apple 蘋果 AirPods Pro 3",
-      "price": 7430,
-      "buyable": true,
-      "status": "ForSale",
-      "url": "https://24h.pchome.com.tw/prod/DYAJCH-1900JGS74"
-    },
-    {
-      "platform": "PChome",
-      "pid": "DYAJCH-1900JYNBP",
-      "name": "Apple 蘋果 AirPods Pro 3",
-      "price": 7058,
-      "buyable": true,
-      "status": "ForSale",
-      "url": "https://24h.pchome.com.tw/prod/DYAJCH-1900JYNBP"
-    },
-    {
-      "platform": "PChome",
-      "pid": "DYAJCH-1900JGS34",
-      "name": "Apple 蘋果 AirPods Pro 3",
-      "price": 7058,
-      "buyable": true,
-      "status": "ForSale",
-      "url": "https://24h.pchome.com.tw/prod/DYAJCH-1900JGS34"
-    },
-    {
-      "platform": "PChome",
-      "pid": "DGAV0M-A900KU64Q",
-      "name": "AirPods Pro 3",
-      "price": 5609,
-      "buyable": true,
-      "status": "ForSale",
-      "url": "https://24h.pchome.com.tw/prod/DGAV0M-A900KU64Q"
-    },
-    {
-      "platform": "PChome",
-      "pid": "DGAV0M-A900KU65N",
-      "name": "AirPods Pro 3",
-      "price": 5609,
-      "buyable": true,
-      "status": "ForSale",
-      "url": "https://24h.pchome.com.tw/prod/DGAV0M-A900KU65N"
-    },
-    {
-      "platform": "PChome",
       "pid": "DGAV0M-A900KU67J",
       "name": "AirPods Pro 3",
       "price": 5609,
@@ -120,12 +39,93 @@
       "url": "https://24h.pchome.com.tw/prod/DYAJCH-A900J8LJC"
     },
     {
+      "platform": "PChome",
+      "pid": "DYAJCH-1900JGS74",
+      "name": "Apple 蘋果 AirPods Pro 3",
+      "price": 7430,
+      "buyable": true,
+      "status": "ForSale",
+      "url": "https://24h.pchome.com.tw/prod/DYAJCH-1900JGS74"
+    },
+    {
+      "platform": "PChome",
+      "pid": "DYAJCH-1900JYNBP",
+      "name": "Apple 蘋果 AirPods Pro 3",
+      "price": 7058,
+      "buyable": true,
+      "status": "ForSale",
+      "url": "https://24h.pchome.com.tw/prod/DYAJCH-1900JYNBP"
+    },
+    {
+      "platform": "PChome",
+      "pid": "DGAV0M-A900KU64Q",
+      "name": "AirPods Pro 3",
+      "price": 5609,
+      "buyable": true,
+      "status": "ForSale",
+      "url": "https://24h.pchome.com.tw/prod/DGAV0M-A900KU64Q"
+    },
+    {
+      "platform": "PChome",
+      "pid": "DGAV0M-A900KU65N",
+      "name": "AirPods Pro 3",
+      "price": 5609,
+      "buyable": true,
+      "status": "ForSale",
+      "url": "https://24h.pchome.com.tw/prod/DGAV0M-A900KU65N"
+    },
+    {
+      "platform": "PChome",
+      "pid": "DYAJCH-1900JGS34",
+      "name": "Apple 蘋果 AirPods Pro 3",
+      "price": 7058,
+      "buyable": true,
+      "status": "ForSale",
+      "url": "https://24h.pchome.com.tw/prod/DYAJCH-1900JGS34"
+    },
+    {
+      "platform": "PChome",
+      "pid": "DGAV0M-A900KU666",
+      "name": "AirPods Pro 3",
+      "price": 5609,
+      "buyable": true,
+      "status": "ForSale",
+      "url": "https://24h.pchome.com.tw/prod/DGAV0M-A900KU666"
+    },
+    {
+      "platform": "PChome",
+      "pid": "DGAV0M-A900KU63H",
+      "name": "AirPods Pro 3",
+      "price": 5609,
+      "buyable": true,
+      "status": "ForSale",
+      "url": "https://24h.pchome.com.tw/prod/DGAV0M-A900KU63H"
+    },
+    {
+      "platform": "PChome",
+      "pid": "DYAJCH-1900JGS6A",
+      "name": "Apple 蘋果 AirPods Pro 3",
+      "price": 7430,
+      "buyable": true,
+      "status": "ForSale",
+      "url": "https://24h.pchome.com.tw/prod/DYAJCH-1900JGS6A"
+    },
+    {
+      "platform": "PChome",
+      "pid": "DYAJCH-1900JLHPE",
+      "name": "Apple 蘋果 AirPods Pro 3",
+      "price": 6599,
+      "buyable": true,
+      "status": "ForSale",
+      "url": "https://24h.pchome.com.tw/prod/DYAJCH-1900JLHPE"
+    },
+    {
       "platform": "momo",
       "pid": "14620292",
       "name": "保護套組【Apple】AirPods Pro 3",
       "price": 6911,
       "buyable": true,
-      "status": "庫存185",
+      "status": "庫存182",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14620292"
     },
     {
@@ -134,7 +134,7 @@
       "name": "保護套組【Apple】AirPods Pro 3",
       "price": 6911,
       "buyable": true,
-      "status": "庫存377",
+      "status": "庫存366",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15328987"
     },
     {
@@ -152,7 +152,7 @@
       "name": "六合一快充線組【Apple】AirPods Pro 3",
       "price": 8090,
       "buyable": true,
-      "status": "庫存185",
+      "status": "庫存182",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14621201"
     },
     {
@@ -170,7 +170,7 @@
       "name": "六合一清潔組【Apple】AirPods Pro 3",
       "price": 7011,
       "buyable": true,
-      "status": "庫存185",
+      "status": "庫存182",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14636804"
     },
     {
@@ -181,24 +181,6 @@
       "buyable": true,
       "status": "庫存9",
       "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=TP00108380000039"
-    },
-    {
-      "platform": "momo",
-      "pid": "14773132",
-      "name": "【Apple】AirPods Pro 3",
-      "price": 7490,
-      "buyable": false,
-      "status": "售完",
-      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14773132"
-    },
-    {
-      "platform": "momo",
-      "pid": "14717284",
-      "name": "【Apple】AirPods Pro 3",
-      "price": 6811,
-      "buyable": false,
-      "status": "售完",
-      "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14717284"
     }
   ]
 }
